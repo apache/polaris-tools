@@ -62,6 +62,6 @@ export const config = {
   OIDC_SCOPE: getConfig("VITE_OIDC_SCOPE", "openid profile email"),
   OIDC_PRINCIPAL_CLAIMS: getConfig(
     "VITE_OIDC_PRINCIPAL_CLAIMS",
-    "sub,principal,principal_name,name",
+    "sub,principal,principal_name,name"
   ),
 }
